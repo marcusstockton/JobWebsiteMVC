@@ -73,6 +73,7 @@ namespace JobWebsiteMVC.Areas.Identity.Pages.Account
             public string ConfirmPassword { get; set; }
 
             [DataType(DataType.Date)]
+            [Display(Name = "Date of Birth")]
             public DateTime? DateOfBirth { get; set; }
 
             [Display(Name = "First Name")]
